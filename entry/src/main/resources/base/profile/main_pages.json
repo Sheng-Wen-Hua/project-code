@@ -1,0 +1,11 @@
+{
+  "src": [
+    "pages2/BasePage",
+    "pages2/ExpensePage",
+    "pages2/HistoryPage",
+    "pages2/HomePage",
+    "pages2/IncomePage",
+    "pages2/Index",
+    "pages2/IncomePage1"
+  ]
+}
